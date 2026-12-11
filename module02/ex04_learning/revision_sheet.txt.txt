@@ -1,0 +1,15 @@
+FRACTIONS
+WHAT IS A FRACTION?
+A fraction shows equal parts of a whole thing. 
+- The bottom number (denominator) tells you how many equal pieces the whole thing is cut into.
+- The top number (numerator) tells you how many of those pieces you have.
+
+AN EVERYDAY EXAMPLE
+Imagine a pizza cut into 4 equal slices. 
+- If you eat 1 slice, you ate 1/4 (one-quarter) of the pizza.
+- If you eat 2 slices, you ate 2/4 of the pizza, which is the exact same amount as 1/2 (half) of the pizza!
+
+REMEMBER
+- Always make sure the pieces are the SAME size before adding or comparing fractions.
+- Whatever you multiply or divide the bottom number by, do the exact same thing to the top number.
+- A bigger bottom number actually means SMALLER slices (1/8 of a pizza is smaller than 1/4!).

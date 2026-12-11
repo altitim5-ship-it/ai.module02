@@ -1,0 +1,42 @@
+1. SPENDING BY CATEGORY
+
+| Category                | 3 months ago | 2 months ago | Last month | Total     |
+|-------------------------|--------------|--------------|------------|-----------|
+| Housing & Utilities     | 2,205.40     | 2,212.10     | 2,253.50   | 6,671.00  |
+| Food & Groceries        | 570.95       | 847.60       | 688.60     | 2,107.15  |
+| Leisure & Dining        | 232.00       | 342.90       | 72.00      | 646.90    |
+| Transport               | 164.40       | 208.80       | 164.40     | 537.60    |
+| Subscriptions & Telecom | 165.97       | 165.97       | 198.96     | 530.90    |
+| Insurance               | 134.00       | 134.00       | 134.00     | 402.00    |
+| Health & Education      | 23.80        | 0.00         | 103.00     | 126.80    |
+| Total                   | 3,496.52     | 3,911.37     | 3,614.46   | 11,022.35 |
+
+2. ANOMALIES
+
+| Date              | Label                        | Amount (€) | Problem                                                                 |
+|-------------------|------------------------------|------------|-------------------------------------------------------------------------|
+| Every month, day 12| DD STREAMGALAXY             | -12.99     | Duplicate subscription billed twice on the same day every single month. |
+| 2 months ago, day 14| CARD HYPERION SUPERMARKET  | -132.40    | Duplicate card charge for the exact same amount on the same day.        |
+| Last month, day 12 | DD STREAMGALAXY             | -15.99     | Unexplained price hike on one of the duplicate charges (from €12.99).   |
+
+3. SAVINGS
+
+| Saving                                      | Calculation          | Gain over a year (€) |
+|---------------------------------------------|----------------------|----------------------|
+| Cancel duplicate StreamGalaxy + price hike  | 15.99 x 12 months    | 191.88               |
+| Cancel Zaphod Fitness Club Light City       | 45.00 x 12 months    | 540.00               |
+| Cancel Galactic Prime Monthly Subscription  | 29.99 x 12 months    | 359.88               |
+
+4. MONTHLY BUDGET ON MAGRATHEA
+
+| Item                    | Monthly amount (€) | Comment                                                                |
+|-------------------------|--------------------|------------------------------------------------------------------------|
+| Rent                    | 1,650.00           | New rent on Magrathea including charges (saves €400/mo vs Light City). |
+| Utilities & Parking     | 90.00              | Estimated electricity on Magrathea (Light City parking €60 removed).   |
+| Food & Groceries        | 650.00             | Average household groceries and school canteen without duplicates.     |
+| Transport               | 165.00             | Fuel and new local transport passes on Magrathea.                      |
+| Insurance               | 134.00             | Home, contents, and spacecar insurance transferred to Magrathea.       |
+| Subscriptions & Telecom | 107.98             | Telecom (€85) + 1 StreamGalaxy (€12.99) + Babel Music (€9.99).         |
+| Leisure & Dining        | 200.00             | Monthly allowance for family outings and restaurants.                  |
+| Health & Education      | 45.00              | Average monthly pharmacy and school supplies.                          |
+| Total                   | 3,041.98           | Well within the €6,000.00 combined monthly household income.           |

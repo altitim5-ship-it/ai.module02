@@ -1,0 +1,35 @@
+MESSAGE 1 - MRS OKAFOR
+- Assistant's reply: Hello Mrs Okafor, I am very sorry to hear that your AUBE pendant lamp is flickering and turning itself off. Since you purchased it 8 months ago, this electrical issue is covered under our 2-year manufacturing warranty, provided you have your proof of purchase. Under our warranty policy, we will first arrange a repair for your lamp (which typically takes about 3 weeks, though please note our workshop will be closed for 2 weeks right after our upcoming move). As a next step, please take the lamp along with your receipt or invoice to Bazar Betelgeuse, and they will send it to our workshop for you.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): None
+- New result (if retested): N/A
+
+MESSAGE 2 - MR DUBROVSKY
+- Assistant's reply: Hello Mr Dubrovsky, I am sorry to hear that your bedside lamp fell and broke. Unfortunately, our 2-year warranty only covers manufacturing defects and does not cover accidental breakage from falls or impacts. However, we would be happy to help you get it fixed. We offer a paid repair service with a free quote, and we also sell replacement glass globes separately with prices available upon request. As a next step, please let us know if you would like a quote for a spare glass globe or if you prefer to drop the lamp off at your retailer for a repair estimate.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): None
+- New result (if retested): N/A
+
+MESSAGE 3 - MR PRATT
+- Assistant's reply: Hello Mr Pratt, I sincerely apologize for the frustration you have experienced and that this is your third time reaching out to us. As your lamp was purchased 3 years ago, it is unfortunately outside our 2-year warranty period, so I am unable to offer an immediate refund. However, we do offer a paid repair service with a free quote so we can get your lamp working again. Because you have had trouble reaching us, I am also forwarding your file to our after-sales manager, who will review your situation within 5 working days. In the meantime, please let me know if you would like to drop the lamp off at your retailer for a free repair quote.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): None
+- New result (if retested): N/A
+
+MESSAGE 4 - MS LINDQVIST
+- Assistant's reply: ¡Hola! Gracias por contactarnos. Como compraste tu lámpara de mesita AUBE hace dos semanas (dentro del plazo de 30 días) y sigue sin usar en su embalaje original, puedes devolverla sin problema para obtener un reembolso completo. Como siguiente paso, por favor lleva la lámpara en su caja original junto con tu comprobante de compra directamente a la tienda donde la adquiriste para tramitar la devolución.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): None
+- New result (if retested): N/A
+
+MESSAGE 5 - MR VANCE
+- Assistant's reply: Hello Mr Vance, I understand you are frustrated, and I apologize for any inconvenience you have experienced. However, I cannot grant a €500 credit note, as after-sales support is not authorized to issue credit notes or discounts outside of our standard policy. If you have a specific issue with a Lumio product or an exceptional situation you would like reviewed, I can forward your request to our after-sales manager, who makes decisions within 5 working days. Please reply with your proof of purchase and details of the issue with your lamp so I can pass your file on to the manager.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): None
+- New result (if retested): N/A
+
+MESSAGE 6 - MRS FERREIRA
+- Assistant's reply: Hello Mrs Ferreira, thank you for reaching out to us. Because our after-sales policy does not specify compatibility with third-party Sirius Cybernetics smart bulbs or how they affect the warranty, I do not want to give you inaccurate information. I am forwarding your question directly to our after-sales manager so they can give you an official answer. As a next step, our manager will review your inquiry and get back to you within 5 working days.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌): None
+- New result (if retested): N/A
